@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>10M → 50M Dashboard</title>
+<style>
+body{font-family:Arial,"Microsoft JhengHei",sans-serif;background:#0f172a;color:#e5e7eb;margin:0}
+header{padding:16px 18px;background:#111827;position:sticky;top:0}
+h1{margin:0;font-size:18px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px;padding:14px 14px 28px}
+.card{background:#111827;border:1px solid #1f2937;border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.k{font-size:12px;opacity:.8} .v{font-size:22px;margin-top:6px}
+.bar{height:10px;background:#1f2937;border-radius:999px;overflow:hidden;margin-top:10px}
+.bar>div{height:100%;background:#22c55e;width:20.0%}
+.row{display:flex;justify-content:space-between;gap:10px;margin-top:8px}
+.pill{padding:6px 10px;border-radius:999px;background:#0b1220;border:1px solid #243044;font-size:12px}
+.small{font-size:12px;opacity:.75;line-height:1.45}
+</style></head><body>
+<header><h1>10M → 50M 監控儀表板</h1></header>
+<div class="grid">
+  <div class="card"><div class="k">市場狀態</div><div class="v">UNKNOWN</div><div class="small">⚠ 交易所資料取得失敗：可能非交易日/網站維護/網路限制。已輸出空白報表供檢查。</div></div>
+  <div class="card"><div class="k">風險溫度（0~100）</div><div class="v">0</div>
+    <div class="row"><div class="pill">量化：70%</div><div class="pill">人工：30%</div></div>
+  </div>
+  <div class="card"><div class="k">5 倍目標進度</div><div class="v">20.00%</div>
+    <div class="bar"><div></div></div>
+    <div class="small">以 50,000,000 為 100%（此為進度顯示）。</div>
+  </div>
+</div></body></html>
